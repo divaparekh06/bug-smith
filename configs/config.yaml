@@ -1,0 +1,12 @@
+seed: 42
+base_model: unsloth/Qwen3.5-4B
+adapter_dir: outputs/adapter
+max_seq_length: 2048
+lora_r: 16
+learning_rate: 2.0e-4
+epochs: 3
+batch_size: 4
+grad_accum: 4
+max_new_tokens: 512
+val_fraction: 0.1
+report_to: none   # set to wandb after `wandb login`
